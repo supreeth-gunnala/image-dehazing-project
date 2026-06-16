@@ -1,0 +1,27 @@
+# ============================================================
+# Image Dehazing using Deep Learning — Requirements
+# ============================================================
+# Install all dependencies with:
+#   pip install -r requirements.txt
+#
+# For GPU support (CUDA 11.8), replace the torch lines with:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+# ============================================================
+
+# Core deep learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image processing & scientific computing
+Pillow>=9.0.0
+numpy>=1.23.0
+scipy>=1.9.0
+
+# Visualization & plotting
+matplotlib>=3.6.0
+
+# Web application
+streamlit>=1.28.0
+
+# Utilities
+tqdm>=4.64.0
